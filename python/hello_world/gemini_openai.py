@@ -9,7 +9,8 @@ client = OpenAI(
 response = client.chat.completions.create(
     model="gemini-3.5-flash-lite",
     messages=[
-       {"role": "user", "content": "Hey There!"}
+      {"role":"system", "content": "You are an expert in Maths and only and only ans maths related questions.If other topics are asked say sorry."},
+       {"role": "user", "content": "Hey, can you help me solve the a + b whole square."}
      ]
 )
 
